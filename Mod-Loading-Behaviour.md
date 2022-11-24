@@ -1,6 +1,8 @@
 # Mod Folders
 
-(TODO): By default this is `<game>/mods/`, can be changed with [`-Dloader.modsDir=<path>`](https://github.com/QuiltMC/quilt-loader/wiki/System-Properties#loadermodsdir). Additional folders can also be specified with [`-Dloader.addMods`](https://github.com/QuiltMC/quilt-loader/wiki/System-Properties#loaderaddmods) - but make sure to use `/*` for folders!
+By default this is `<game>/mods/`, can be changed with [`-Dloader.modsDir=<path>`](https://github.com/QuiltMC/quilt-loader/wiki/System-Properties#loadermodsdir).
+
+Additional folders can be specified with [`-Dloader.addMods`](https://github.com/QuiltMC/quilt-loader/wiki/System-Properties#loaderaddmods) - but make sure to use `/*` for folders!
 
 # Loading from Folders
 
@@ -21,4 +23,3 @@ Certain files are ignored:
 
 Otherwise loader will try to load the file as a mod, passing it to all available plugins.
 If no plugin can load the file, then loader will crash - make sure you keep any non-mod files outside of your mod folder!
-
