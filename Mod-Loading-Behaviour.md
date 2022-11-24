@@ -6,7 +6,7 @@
 
 If the configuration option [`load_sub_folders`](https://github.com/QuiltMC/quilt-loader/wiki/Configuration-options#load_sub_folders) is true (which it is by default), then this searches sub-folders inside the main mods folders, with a few exceptions:
 * Folders that start with . or end with .disabled are ignored.
-* Folders that contain a file named quilt_loader_ignored (no extension) are ignored.
+* Folders that contain a file named `quilt_loader_ignored` (no extension) are ignored.
 * Folders that start with a digit, <, or > are ignored by this option, since they are controlled by the option below.
 
 If the configuration option [`restrict_game_versions`](https://github.com/QuiltMC/quilt-loader/wiki/Configuration-options#restrict_game_versions) is true (which it is by default), then that folder is only searched if it matches the game option.
