@@ -22,4 +22,4 @@ Certain files are ignored:
 * Files that end with `.disabled` (for example `mod.jar.disabled`)
 
 Otherwise loader will try to load the file as a mod, passing it to all available plugins.
-If no plugin can load the file, then loader will crash - make sure you keep any non-mod files outside of your mod folder!
+If no plugin can load the file, ~~then loader will crash - make sure you keep any non-mod files outside of your mod folder!~~ **edit: after beta 25 the crash has been removed - however it will be brought back in the future, after load plugins have been released!**
