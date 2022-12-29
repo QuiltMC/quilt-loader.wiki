@@ -74,7 +74,9 @@ By default loader gathers exceptions thrown by entrypoint invocations into a sin
 
 ## `loader.debug.loadLate`
 
-TODO!
+By default quilt-loader orders mods in a semi-random order (it's based on how a HashMap orders mod ids). This property allows you to force a list of mods to be loaded last.
+
+The value should be a comma-separated list of mod ids, for example "modmenu,buildcraft-all," would load all mods, then "modmenu" (if present), then "buildcraft-all" (if present).
 
 ## `loader.debug.replaceVersion`
 
