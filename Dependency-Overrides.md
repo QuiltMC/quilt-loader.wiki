@@ -1,5 +1,3 @@
-*(This wiki is still work-in-progress, but you can use dependency overrides just fine!)*
-
 Mod dependencies can be changed by creating a json config file `<mc-dir>/config/quilt-loader-overrides.json`.
 
 When creating overrides it's helpful to set the system property `loader.debug.dump_override_paths` to true by adding ` -Dloader.debug.dump_override_paths=true ` to your Java/JVM Arguments in your launcher. This prints every path you need to use when overriding mods.
