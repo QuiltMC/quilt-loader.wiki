@@ -28,7 +28,7 @@ The `depends` and `breaks` fields are arrays of override objects, which may be a
   }
 }
 ```
-Additions are new dependencies. The object in `add` must be a valid dependency object, as specified in the [quilt.mod.json specification](https://github.com/QuiltMC/rfcs/blob/main/specification/0002-quilt.mod.json.md#dependency-objects)
+Additions are new dependencies. The object in `add` must be a valid dependency object, as specified in the [quilt.mod.json specification](https://github.com/QuiltMC/rfcs/blob/main/specification/0002-quilt.mod.json.md#dependency-objects).
 
 # Removals
 ```json
