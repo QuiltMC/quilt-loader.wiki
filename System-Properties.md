@@ -36,6 +36,10 @@ Used to replace the default mods folder. If this path is relative then it will b
 
 Used to replace the default config folder. If this path is relative then it will be resolved against the game directory. Defaults to `config`.
 
+## `loader.cacheDir`
+
+Used to replace the default cache folder. If this path is relative then it will be resolved against the game directory. Defaults to `cache`.
+
 ## `loader.defaultConfigExtension`
 
 TODO!
