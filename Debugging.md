@@ -6,3 +6,4 @@ This doesn't store the output in any log files - instead you'll need to look at 
 
 `-Dloader.debug.dump_class_to_mod=true` is an alternative, that shows less information.
 
+`-Dloader.transform_cache.disable_optimised_compression=true` can be used to change the transform cache into a readable zip file, which you can then inspect to see if any mods contain unexpected classes.
